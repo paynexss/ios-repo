@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: paynexss's repo
-Date: Mon, 12 Oct 2026 02:30:39 +0000
+Date: Sat, 12 Dec 2026 18:25:21 +0000
 MD5Sum:
- 673601e7a2ec7522fcd07a48e4accd2d     3280 Packages
- 8e6543a62aebc3301da0c82b7747a529     1391 Packages.gz
- fbd0f823a9ef99e63fe9c3aec9ac8cb1     1497 Packages.bz2
+ fcd005017fc88ca9a3deb71168d2fb54     4112 Packages
+ 813d8d6f8cd6cbf7c3ef16dcb73ec7b1     1666 Packages.gz
+ 4c7febd9dae9a4311e9c90a986edee08     1830 Packages.bz2
 SHA1:
- b4cbf1a0420954f775a2296e4327a451936c29a3     3280 Packages
- 1017b8dfb0348f5b819c991a5c734ab3d0455043     1391 Packages.gz
- 7242d8809650196b9fc3854e176a871046da5e98     1497 Packages.bz2
+ 1368362a9aac1bb53a17f24156a3eb480d48e08e     4112 Packages
+ cac8ca6a2e597164ad2a3fa595da45c1dd90dea4     1666 Packages.gz
+ 0940a64ad2f29b7ccab4115f90e102a13f8e49dd     1830 Packages.bz2
 SHA256:
- 2d1f795c0f4796b9561e610e68af4639b0ce520144b5183fe85c754d8bc7c46d     3280 Packages
- 8c2e6bc28ef3335d4ccc4f51ecae64f156c82bff3388eed202a408703a5635c7     1391 Packages.gz
- 47eb6a8dfc6d5507d343a766de3644c688a563622d0d3d289801a35fc634961c     1497 Packages.bz2
+ 8b63d7a6d965bff8fe92017fcd6c45c426fa12bf370b8dea2e3877834e46b34e     4112 Packages
+ d9abddc9a524772ec11281578d80b8afb82ee0ab9572c57226b9745f844d2715     1666 Packages.gz
+ 8d85c89d5c8950b2ce67accdcedf5d31d8beeb018e779986980bc8acf7b29e12     1830 Packages.bz2

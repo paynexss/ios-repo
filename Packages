@@ -18,6 +18,26 @@ MD5sum: e4c6b4bce08867b2664fb4fda7dc189d
 SHA1: 15a6adb6392b59b82e5349435094319b980a2992
 SHA256: 6f80913b0c43530c41b6ede52b84951584ef2ab39eb7a4fba305092c82096de6
 
+Package: com.payne.surgepro4049
+Name: Surge Pro Universal
+Version: 0.4.0+rootless
+Architecture: iphoneos-arm64
+Description: Capability-driven Surge runtime adaptation with guarded native discovery and feature diagnostics; unsupported capabilities are skipped.
+Maintainer: YG
+Author: YG
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)
+SileoDepiction: https://repo.paynexss.fun/sileo/com.payne.surgepro4049.json
+Homepage: https://github.com/paynexss
+Icon: https://repo.paynexss.fun/icons/com.payne.surgepro4049.png
+Tag: purpose::extension
+Installed-Size: 180
+Filename: ./debs/com.payne.surgepro4049_0.4.0+rootless_iphoneos-arm64.deb
+Size: 51320
+MD5sum: b1d2c3801331566c625c166e24eb7119
+SHA1: e93a260a83ea2f5e9abb86ef906894a99ab9e0e5
+SHA256: 7b93e09702a86cfce0c91bc05c1051cea07b5f14f5563ae4a1066d54f181f571
+
 Package: com.paynexc.tweak.egernprounlock
 Name: EgernProUnlock
 Version: 2.5.0

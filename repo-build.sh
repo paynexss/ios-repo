@@ -24,6 +24,7 @@ SRC_DEBS=(
   "$HOME/Reverse/projects/ios_tweaks/SJJUnlock/packages/com.paynexc.tweak.sjjunlock_1.2.0-1+debug_iphoneos-arm64.deb"
   "$HOME/Reverse/projects/ios_tweaks/RexProUnlock/packages/com.paynexc.tweak.rexprounlock_1.8.0_iphoneos-arm64.deb"
   "$HOME/Reverse/projects/github/Tap2DebugRootless/packages/com.harans.tweak.shortcuttodebug_0.2.0-7+debug_iphoneos-arm64.deb"
+  "$HOME/Reverse/projects/ios_tweaks/SurgeProUniversal/packages/rootless/com.payne.surgepro4049_0.4.0+rootless_iphoneos-arm64.deb"
 )
 
 [ -x "$TOOLKIT/debrepo.sh" ] || { echo "找不到 $TOOLKIT/debrepo.sh（可用 IOS_TOOLKIT=… 指定）" >&2; exit 1; }

@@ -1,0 +1,66 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tintColor": "#64D2FF",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# Surge Pro Universal\n\nCapability-driven Surge runtime adaptation with guarded native discovery and feature diagnostics; unsupported capabilities are skipped.\n\n**版本** 0.4.0+rootless ｜ **架构** iphoneos-arm64 ｜ **分类** Tweaks\n\n**依赖**：`firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)`\n\n---\n\n来自 paynexss's repo。源地址：`https://repo.paynexss.fun`"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.4.0+rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "标识",
+          "text": "com.payne.surgepro4049"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "大小",
+          "text": "50.1 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "Tweaks"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "依赖",
+          "text": "firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护者",
+          "text": "YG"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "## 0.4.0+rootless\n\n- 当前版本 0.4.0+rootless\n- 由 YG 维护\n\n> 发布记录见源首页 index.html"
+        }
+      ]
+    }
+  ],
+  "headerImage": "https://repo.paynexss.fun/assets/banner-com.payne.surgepro4049.png"
+}

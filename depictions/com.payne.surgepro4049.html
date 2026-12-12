@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Surge Pro Universal</title>
+  <style>
+    :root {
+      --bg: #fbfbfa;
+      --card-bg: #ffffff;
+      --border: #eceae5;
+      --border-subtle: #f2f0eb;
+      --text: #37352f;
+      --text-sec: #787774;
+      --text-ter: #9b9a97;
+      --primary-btn-bg: #2f2e2c;
+      --primary-btn-text: #ffffff;
+      --sec-btn-bg: #f1f0ec;
+      --sec-btn-text: #37352f;
+      --radius: 12px;
+      --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #181819;
+        --card-bg: #212123;
+        --border: #2e2e31;
+        --border-subtle: #272729;
+        --text: #ececed;
+        --text-sec: #9b9b9f;
+        --text-ter: #68686c;
+        --primary-btn-bg: #ececed;
+        --primary-btn-text: #181819;
+        --sec-btn-bg: #2c2c2f;
+        --sec-btn-text: #ececed;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: env(safe-area-inset-top, 20px) 16px env(safe-area-inset-bottom, 28px);
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .nav {
+      margin-bottom: 12px;
+    }
+    .nav a {
+      color: var(--text-sec);
+      text-decoration: none;
+      font-size: 0.86rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+    .nav a:hover {
+      color: var(--text);
+    }
+    .header-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 13px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    }
+    .pkg-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      object-fit: cover;
+    }
+    .header-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .pkg-name {
+      font-size: 1.12rem;
+      font-weight: 650;
+      color: var(--text);
+    }
+    .pkg-id {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--text-ter);
+      margin-top: 1px;
+    }
+    .btn-download {
+      padding: 6px 13px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary-btn-text);
+      background: var(--primary-btn-bg);
+      border-radius: 7px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+    .btn-download:hover {
+      opacity: 0.88;
+    }
+    .card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    }
+    .card-title {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-ter);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+    .desc p {
+      font-size: 0.86rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+    .table tr + tr {
+      border-top: 1px solid var(--border-subtle);
+    }
+    .table th {
+      text-align: left;
+      padding: 7px 0;
+      color: var(--text-sec);
+      font-weight: 400;
+      width: 32%;
+    }
+    .table td {
+      padding: 7px 0;
+      color: var(--text);
+      word-break: break-all;
+    }
+    .footer {
+      text-align: center;
+      font-size: 0.74rem;
+      color: var(--text-ter);
+      margin-top: 16px;
+    }
+    .footer code {
+      font-family: var(--mono);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <a href="../index.html">‹ 返回源首页</a>
+    </div>
+
+    <div class="header-card">
+      <img class="pkg-icon" src="../icons/com.payne.surgepro4049.png" alt="">
+      <div class="header-info">
+        <h1 class="pkg-name">Surge Pro Universal</h1>
+        <div class="pkg-id">com.payne.surgepro4049 · v0.4.0+rootless</div>
+      </div>
+      <a class="btn-download" href="../debs/com.payne.surgepro4049_0.4.0+rootless_iphoneos-arm64.deb" download>下载</a>
+    </div>
+
+    <div class="card">
+      <div class="card-title">简介</div>
+      <div class="desc"><p>Capability-driven Surge runtime adaptation with guarded native discovery and feature diagnostics; unsupported capabilities are skipped.</p></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">信息</div>
+      <table class="table">
+        <tr><th>标识</th><td><code>com.payne.surgepro4049</code></td></tr>
+        <tr><th>版本</th><td>0.4.0+rootless</td></tr>
+        <tr><th>架构</th><td>iphoneos-arm64</td></tr>
+        <tr><th>分类</th><td>Tweaks</td></tr>
+        <tr><th>大小</th><td>50.1 KB</td></tr>
+        <tr><th>依赖</th><td>firmware (&gt;= 15.0), mobilesubstrate (&gt;= 0.9.5000)</td></tr>
+        <tr><th>维护者</th><td>YG</td></tr>
+      </table>
+    </div>
+
+    <div class="footer">
+      paynexss's repo · <code>https://repo.paynexss.fun</code>
+    </div>
+  </div>
+</body>
+</html>
