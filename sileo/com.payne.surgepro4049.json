@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# Surge Pro Universal\n\nCapability-driven Surge runtime adaptation with guarded native discovery and feature diagnostics; unsupported capabilities are skipped.\n\n**版本** 0.4.0+rootless ｜ **架构** iphoneos-arm64 ｜ **分类** Tweaks\n\n**依赖**：`firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)`\n\n---\n\n来自 paynexss's repo。源地址：`https://repo.paynexss.fun`"
+          "markdown": "# Surge Pro Universal\n\nCapability-driven Surge runtime adaptation with guarded native discovery and feature diagnostics; unsupported capabilities are skipped.\n\n**版本** 0.4.1+rootless ｜ **架构** iphoneos-arm64 ｜ **分类** Tweaks\n\n**依赖**：`firmware (>= 15.0), mobilesubstrate (>= 0.9.5000)`\n\n---\n\n来自 paynexss's repo。源地址：`https://repo.paynexss.fun`"
         },
         {
           "class": "DepictionSeparatorView"
@@ -17,7 +17,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.4.0+rootless"
+          "text": "0.4.1+rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "大小",
-          "text": "50.2 KB"
+          "text": "53.2 KB"
         },
         {
           "class": "DepictionTableTextView",
@@ -57,7 +57,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "## 0.4.0+rootless\n\n- 当前版本 0.4.0+rootless\n- 由 PayNe 维护\n\n> 发布记录见源首页 index.html"
+          "markdown": "## 0.4.1+rootless\n\n- 当前版本 0.4.1+rootless\n- 由 PayNe 维护\n\n> 发布记录见源首页 index.html"
         }
       ]
     }
