@@ -32,7 +32,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "大小",
-          "text": "50.1 KB"
+          "text": "50.2 KB"
         },
         {
           "class": "DepictionTableTextView",
@@ -47,7 +47,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "维护者",
-          "text": "YG"
+          "text": "PayNe"
         }
       ]
     },
@@ -57,7 +57,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "## 0.4.0+rootless\n\n- 当前版本 0.4.0+rootless\n- 由 YG 维护\n\n> 发布记录见源首页 index.html"
+          "markdown": "## 0.4.0+rootless\n\n- 当前版本 0.4.0+rootless\n- 由 PayNe 维护\n\n> 发布记录见源首页 index.html"
         }
       ]
     }
